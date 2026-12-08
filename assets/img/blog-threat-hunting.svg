@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Global Threat Hunting Radar & Telemetry Map">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070D"/>
+      <stop offset="55%" stop-color="#0A1429"/>
+      <stop offset="100%" stop-color="#071022"/>
+    </linearGradient>
+    <linearGradient id="blueCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D6BFF"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="cyanFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="blueFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D6BFF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#1D6BFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#1D6BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#04070D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1D6BFF" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGrad)"/>
+  <rect width="800" height="500" fill="url(#microGrid)"/>
+  <!-- Polar Radar Circles -->
+  <circle cx="400" cy="250" r="185" fill="#071226" fill-opacity="0.7" stroke="#1D6BFF" stroke-width="2"/>
+  <circle cx="400" cy="250" r="130" fill="none" stroke="#1D6BFF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="400" cy="250" r="75" fill="none" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="215" y1="250" x2="585" y2="250" stroke="#1D6BFF" stroke-opacity="0.45"/>
+  <line x1="400" y1="65" x2="400" y2="435" stroke="#1D6BFF" stroke-opacity="0.45"/>
+  <!-- Radar Sweep Sector -->
+  <path d="M400 250 L400 65 A185 185 0 0 1 560 158 Z" fill="url(#cyanFade)"/>
+  <line x1="400" y1="250" x2="560" y2="158" stroke="#00E5FF" stroke-width="3" filter="url(#glow)"/>
+  <!-- Threat Anomaly Pings -->
+  <circle cx="496" cy="186" r="7" fill="#00E5FF" filter="url(#glow)"/>
+  <circle cx="310" cy="182" r="6" fill="#F59E0B"/>
+  <circle cx="458" cy="336" r="6" fill="#EF4444"/>
+  <circle cx="342" cy="316" r="5" fill="#00E5FF"/>
+</svg>

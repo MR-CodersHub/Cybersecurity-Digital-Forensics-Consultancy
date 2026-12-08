@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Tier-4 Enterprise Server Infrastructure Vault">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070D"/>
+      <stop offset="55%" stop-color="#0A1429"/>
+      <stop offset="100%" stop-color="#071022"/>
+    </linearGradient>
+    <linearGradient id="blueCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D6BFF"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="cyanFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="blueFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D6BFF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#1D6BFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#1D6BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#04070D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1D6BFF" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGrad)"/>
+  <circle cx="400" cy="240" r="210" fill="url(#coreGlow)"/>
+  <!-- Corridor perspective floor -->
+  <polygon points="310,335 490,335 760,500 40,500" fill="#071226" stroke="#1D6BFF" stroke-opacity="0.3"/>
+  <line x1="400" y1="335" x2="400" y2="500" stroke="#00E5FF" stroke-opacity="0.3" stroke-dasharray="10 8" stroke-width="2"/>
+  <!-- Left Server Racks (3 perspective bays) -->
+  <polygon points="56,36 176,92 176,412 56,468" fill="#09152B" stroke="#1D6BFF" stroke-width="2"/>
+  <polygon points="186,96 270,136 270,376 186,408" fill="#0B1933" stroke="#1D6BFF" stroke-opacity="0.8" stroke-width="1.6"/>
+  <polygon points="278,140 330,164 330,350 278,372" fill="#0D1D3B" stroke="#00E5FF" stroke-opacity="0.6" stroke-width="1.4"/>
+  <!-- Right Server Racks (3 perspective bays) -->
+  <polygon points="744,36 624,92 624,412 744,468" fill="#09152B" stroke="#1D6BFF" stroke-width="2"/>
+  <polygon points="614,96 530,136 530,376 614,408" fill="#0B1933" stroke="#1D6BFF" stroke-opacity="0.8" stroke-width="1.6"/>
+  <polygon points="522,140 470,164 470,350 522,372" fill="#0D1D3B" stroke="#00E5FF" stroke-opacity="0.6" stroke-width="1.4"/>
+  <!-- Glowing Server Blade Strips Left -->
+  <g fill="#00E5FF" filter="url(#glow)">
+    <rect x="74" y="96" width="84" height="5" rx="2"/>
+    <rect x="74" y="132" width="84" height="5" rx="2" fill="#1D6BFF"/>
+    <rect x="74" y="168" width="84" height="5" rx="2"/>
+    <rect x="74" y="204" width="84" height="5" rx="2"/>
+    <rect x="74" y="240" width="84" height="5" rx="2" fill="#1D6BFF"/>
+    <rect x="74" y="276" width="84" height="5" rx="2"/>
+    <rect x="74" y="312" width="84" height="5" rx="2"/>
+    <rect x="74" y="348" width="84" height="5" rx="2" fill="#1D6BFF"/>
+    <rect x="200" y="142" width="56" height="4" rx="2"/>
+    <rect x="200" y="176" width="56" height="4" rx="2" fill="#1D6BFF"/>
+    <rect x="200" y="210" width="56" height="4" rx="2"/>
+    <rect x="200" y="244" width="56" height="4" rx="2"/>
+    <rect x="200" y="278" width="56" height="4" rx="2" fill="#1D6BFF"/>
+    <rect x="200" y="312" width="56" height="4" rx="2"/>
+  </g>
+  <!-- Glowing Server Blade Strips Right -->
+  <g fill="#00E5FF" filter="url(#glow)">
+    <rect x="642" y="96" width="84" height="5" rx="2"/>
+    <rect x="642" y="132" width="84" height="5" rx="2" fill="#1D6BFF"/>
+    <rect x="642" y="168" width="84" height="5" rx="2"/>
+    <rect x="642" y="204" width="84" height="5" rx="2"/>
+    <rect x="642" y="240" width="84" height="5" rx="2" fill="#1D6BFF"/>
+    <rect x="642" y="276" width="84" height="5" rx="2"/>
+    <rect x="642" y="312" width="84" height="5" rx="2"/>
+    <rect x="642" y="348" width="84" height="5" rx="2" fill="#1D6BFF"/>
+    <rect x="544" y="142" width="56" height="4" rx="2"/>
+    <rect x="544" y="176" width="56" height="4" rx="2" fill="#1D6BFF"/>
+    <rect x="544" y="210" width="56" height="4" rx="2"/>
+    <rect x="544" y="244" width="56" height="4" rx="2"/>
+    <rect x="544" y="278" width="56" height="4" rx="2" fill="#1D6BFF"/>
+    <rect x="544" y="312" width="56" height="4" rx="2"/>
+  </g>
+  <!-- Center Security Airlock Portal -->
+  <rect x="342" y="168" width="116" height="167" rx="8" fill="#061022" stroke="#00E5FF" stroke-width="2" filter="url(#glow)"/>
+  <circle cx="400" cy="248" r="28" fill="none" stroke="#00E5FF" stroke-width="2"/>
+  <path d="M400 228 L417 236 V250 C417 262 409 270 400 274 C391 270 383 262 383 250 V236 Z" fill="#1D6BFF" fill-opacity="0.45" stroke="#00E5FF" stroke-width="1.6"/>
+</svg>

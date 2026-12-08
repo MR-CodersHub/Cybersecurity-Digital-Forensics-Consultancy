@@ -1,0 +1,259 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service Details - CyberShield Cybersecurity &amp; Forensics</title>
+  <meta name="description" content="Detailed technical scope, execution phases, compliance frameworks, and FAQs for Penetration Testing, Vulnerability Assessments, Security Audits, Incident Response, and Digital Forensics.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <script src="assets/js/theme-init.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link id="bs-stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="cs-navbar sticky-top">
+    <nav class="navbar navbar-expand-lg py-2" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="cs-brand" href="index.html">
+          <span class="cs-brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="2.5"/></svg>
+          </span>
+          <span class="cs-brand-text">CyberShield</span>
+        </a>
+
+        <div class="d-flex align-items-center gap-1 gap-sm-2 order-lg-3">
+          <button id="rtl-toggle" type="button" class="cs-util-btn" aria-pressed="false" aria-label="Switch layout to Right-to-Left">
+            <span class="cs-dir-label" aria-hidden="true">RTL</span>
+          </button>
+          <button id="theme-toggle" type="button" class="cs-util-btn" aria-pressed="false" aria-label="Switch to light theme">
+            <svg class="cs-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="cs-icon-moon d-none" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <a href="consultation.html" class="btn-cs-primary btn-cs-sm d-none d-xl-inline-flex">Consultation</a>
+          <button class="cs-navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#csPrimaryNav" aria-controls="csPrimaryNav" aria-expanded="false" aria-label="Toggle navigation">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2 justify-content-center" id="csPrimaryNav">
+          <ul class="navbar-nav align-items-lg-center gap-lg-1 py-2 py-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Service</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item d-xl-none mt-2 mt-lg-0 ms-lg-2">
+              <a class="btn-cs-primary btn-cs-sm w-100" href="consultation.html">Book Consultation</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div id="service-details-root">
+      <!-- SECTION 1: Service Deep-Dive Hero & Interactive Switcher -->
+      <section id="service-detail-hero" class="cs-section cs-cyber-bg cs-hero-center">
+        <div class="container">
+          <nav aria-label="breadcrumb" class="mb-3">
+            <ol class="breadcrumb small">
+              <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+              <li class="breadcrumb-item"><a href="services.html">Services</a></li>
+              <li id="sd-breadcrumb" class="breadcrumb-item active" aria-current="page">Full-Scope Penetration Testing</li>
+            </ol>
+          </nav>
+
+          <div class="d-flex flex-wrap gap-2 mb-4" aria-label="Switch Service Practice">
+            <button type="button" class="cs-filter-btn active" data-service-switch="pentest">Penetration Testing</button>
+            <button type="button" class="cs-filter-btn" data-service-switch="vulnerability">Vulnerability Assessment</button>
+            <button type="button" class="cs-filter-btn" data-service-switch="audits">Security Audits</button>
+            <button type="button" class="cs-filter-btn" data-service-switch="incident-response">Incident Response</button>
+            <button type="button" class="cs-filter-btn" data-service-switch="forensics">Digital Forensics</button>
+          </div>
+
+          <div class="row align-items-center g-5">
+            <div class="col-lg-9">
+              <span id="sd-badge" class="cs-eyebrow mb-3">OFFENSIVE SECURITY // CREST &amp; PTES</span>
+              <h1 id="sd-title" class="cs-hero-title mb-3">Full-Scope Penetration Testing</h1>
+              <p id="sd-subtitle" class="lead mb-4">Adversary-emulated manual exploitation across web applications, APIs, cloud control planes, and internal Active Directory networks.</p>
+              <div class="cs-badge-cyber mb-4" id="sd-sla">Report Delivery: 5 Business Days Post-Test</div>
+              <div class="d-flex flex-wrap gap-3">
+                <a id="sd-book-link" href="consultation.html?service=pentest" class="btn-cs-primary">Scope This Service</a>
+                <a href="case-studies.html" class="btn-cs-outline">View Related Outcomes</a>
+              </div>
+            </div>
+            <div class="col-lg-9">
+              <div class="cs-card p-3">
+                <div class="cs-media-frame cs-ratio-16x10">
+                  <img id="sd-hero-img" src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80" alt="Penetration testing console with security code analysis" width="800" height="500">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: Technical Scope & Assessment Vectors -->
+      <section id="service-scope" class="cs-section cs-section-alt">
+        <div class="container">
+          <div class="mb-4">
+            <span class="cs-eyebrow mb-2">Technical Coverage</span>
+            <h2 class="cs-section-title mb-2">Assessment Vectors &amp; Inspection Scope</h2>
+            <p class="mb-0">Key architectural domains examined during this engagement track.</p>
+          </div>
+          <div class="row g-4" id="sd-vectors-grid">
+            <!-- Populated dynamically by main.js; fallback static structure rendered cleanly -->
+            <div class="col-md-6"><div class="cs-card p-4 h-100"><h3 class="h5 fw-bold mb-2">External Perimeter &amp; Cloud Edge</h3><p class="mb-0 small">Attack-surface enumeration, TLS/cipher auditing, edge proxy bypasses, and exposed administration planes.</p></div></div>
+            <div class="col-md-6"><div class="cs-card p-4 h-100"><h3 class="h5 fw-bold mb-2">Web Applications &amp; APIs</h3><p class="mb-0 small">Manual OWASP ASVS Level 2/3 validation covering IDOR, auth-token forgery, SSRF, and business-logic abuse.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Execution Workflow & Phases -->
+      <section id="service-workflow" class="cs-section">
+        <div class="container">
+          <div class="text-center mx-auto mb-5" style="max-width: 700px;">
+            <span class="cs-eyebrow mb-2">Execution Timeline</span>
+            <h2 class="cs-section-title mb-2">Phased Delivery From RoE to Retest</h2>
+            <p class="mb-0">Structured milestones ensuring engineering clarity and zero unplanned disruption.</p>
+          </div>
+          <div class="row g-4" id="sd-phases-list">
+            <div class="col-md-6 col-lg-3"><div class="cs-card p-4 h-100"><span class="cs-eyebrow mb-3">01</span><h3 class="h5 fw-bold mb-2">Rules of Engagement</h3><p class="small mb-0">Non-destructive boundaries, emergency pause contacts, and crown-jewel mapping.</p></div></div>
+            <div class="col-md-6 col-lg-3"><div class="cs-card p-4 h-100"><span class="cs-eyebrow mb-3">02</span><h3 class="h5 fw-bold mb-2">Deep Discovery</h3><p class="small mb-0">Asset mapping combining telemetry with senior engineering analysis.</p></div></div>
+            <div class="col-md-6 col-lg-3"><div class="cs-card p-4 h-100"><span class="cs-eyebrow mb-3">03</span><h3 class="h5 fw-bold mb-2">Controlled Validation</h3><p class="small mb-0">Manual chaining and verification under strict safety guardrails.</p></div></div>
+            <div class="col-md-6 col-lg-3"><div class="cs-card p-4 h-100"><span class="cs-eyebrow mb-3">04</span><h3 class="h5 fw-bold mb-2">Readout &amp; Retest</h3><p class="small mb-0">Executive brief, patch verification, and 90-day complimentary retest.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Standards Mapping & Severity Telemetry -->
+      <section id="service-standards" class="cs-section cs-section-alt">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+              <span class="cs-eyebrow mb-2">Frameworks &amp; Standards</span>
+              <h2 class="cs-section-title mb-3">Aligned With International Security Standards</h2>
+              <p class="mb-4">Findings and evidence artifacts map seamlessly to internal governance policies and third-party auditor demands.</p>
+              <div class="d-flex flex-wrap gap-2" id="sd-standards-list">
+                <span class="cs-badge-cyber">OWASP ASVS v4.0</span>
+                <span class="cs-badge-cyber">PTES Standard</span>
+                <span class="cs-badge-cyber">MITRE ATT&amp;CK v15</span>
+                <span class="cs-badge-cyber">CREST Accredited</span>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="cs-terminal-box p-4">
+                <div class="cs-mono small text-info mb-3">// TYPICAL HISTORICAL FINDING SEVERITY DISTRIBUTION</div>
+                <div id="sd-cvss-bars"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: Service FAQs & Confidentiality Protocol -->
+      <section id="service-faq" class="cs-section">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <div class="text-center mb-4">
+                <span class="cs-eyebrow mb-2">Procurement &amp; Safety</span>
+                <h2 class="cs-section-title mb-2">Technical &amp; Confidentiality Questions</h2>
+              </div>
+              <div class="accordion cs-accordion" id="sd-faq-accordion"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: Book Service CTA -->
+      <section id="service-detail-cta" class="cs-section pt-0">
+        <div class="container">
+          <div class="cs-cta-banner p-4 p-lg-5">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-8">
+                <h2 class="cs-section-title mb-2">Ready to Initiate Assessment Scoping?</h2>
+                <p class="mb-0">Submit your environment scope and preferred timeline. Mutual NDA and principal engineer review included.</p>
+              </div>
+              <div class="col-lg-4 d-flex justify-content-lg-end gap-3">
+                <a href="consultation.html" class="btn-cs-primary">Schedule Briefing</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="cs-footer">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-4">
+          <a class="cs-brand mb-3" href="index.html">
+            <span class="cs-brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="2.5"/></svg>
+            </span>
+            <span>CyberShield</span>
+          </a>
+          <p class="small mb-3">Global Cybersecurity &amp; Digital Forensics Consultancy protecting financial networks, healthcare infrastructure, SaaS enterprises, and public institutions.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="cs-badge-cyber">24/7 IR Hotline: +1 (703) 555-0199</span>
+            <span class="cs-badge-cyber cs-mono">PGP: 8F4A 9C21 E01B</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="cs-footer-title">Quick Links</div>
+          <ul class="cs-footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home-2.html">Home 2</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Service</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="cs-footer-title">Solutions &amp; Intel</div>
+          <ul class="cs-footer-links">
+            <li><a href="solutions.html">Industry Solutions</a></li>
+            <li><a href="case-studies.html">Case Studies</a></li>
+            <li><a href="resources.html">Resources Library</a></li>
+            <li><a href="blog-details.html">Featured Research</a></li>
+            <li><a href="service-details.html">Service Details</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4 col-lg-3">
+          <div class="cs-footer-title">Engagement &amp; Portal</div>
+          <ul class="cs-footer-links">
+            <li><a href="consultation.html">Book Consultation</a></li>
+            <li><a href="coming-soon.html">Portal Upgrade Schedule</a></li>
+            <li><a href="404.html">404 Diagnostic Route</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-3 small text-secondary">
+        <span>&copy; 2026 CyberShield Consultancy LLC. All Rights Reserved.</span>
+        <span class="cs-mono">ZERO-DISCLOSURE NDA // ISO 27001 &amp; CREST ALIGNED</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/forms.js"></script>
+</body>
+</html>
+
+
+
+
+
+

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 520" width="480" height="520" role="img" aria-label="Hana Kato, Cloud & Compliance Director">
+    
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070D"/>
+      <stop offset="55%" stop-color="#0A1429"/>
+      <stop offset="100%" stop-color="#071022"/>
+    </linearGradient>
+    <linearGradient id="blueCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D6BFF"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="cyanFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="blueFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D6BFF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#1D6BFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#1D6BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#04070D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1D6BFF" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+    <rect width="480" height="520" fill="url(#bgGrad)"/>
+    <rect width="480" height="520" fill="url(#microGrid)"/>
+    <circle cx="240" cy="200" r="190" fill="url(#coreGlow)"/>
+    <!-- Architectural Halo -->
+    <circle cx="240" cy="196" r="142" fill="none" stroke="#1D6BFF" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="10 6"/>
+    <!-- Shoulders & Tailored Blazer -->
+    <path d="M58 520 C68 380 138 338 240 338 C342 338 412 380 422 520 Z" fill="#0D1B35" stroke="#1D6BFF" stroke-opacity="0.4" stroke-width="2"/>
+    <!-- Shirt & Lapels -->
+    <polygon points="200,338 240,444 280,338" fill="#E9F2FF"/>
+    <polygon points="175,342 216,448 164,458" fill="#071226" fill-opacity="0.65"/>
+    <polygon points="305,342 264,448 316,458" fill="#071226" fill-opacity="0.65"/>
+    
+    <!-- Neck -->
+    <rect x="212" y="268" width="56" height="84" rx="22" fill="#CAA88E"/>
+    <!-- Head & Jawline -->
+    <ellipse cx="240" cy="204" rx="74" ry="88" fill="#EBD0BA" stroke="#00E5FF" stroke-opacity="0.3" stroke-width="1.5"/>
+    <!-- Hair -->
+    <path d="M162 246 C158 134 196 104 240 104 C284 104 322 134 318 246 L300 226 C298 158 274 140 240 140 C206 140 182 158 180 226 Z" fill="#0F172A"/>
+    <!-- Minimalist Geometric Facial Shading (Clean Executive Vector Portrait) -->
+    <path d="M196 184 Q212 178 228 184" fill="none" stroke="#1F2430" stroke-width="4" stroke-linecap="round"/>
+    <path d="M252 184 Q268 178 284 184" fill="none" stroke="#1F2430" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="212" cy="198" r="5" fill="#0C172B"/>
+    <circle cx="268" cy="198" r="5" fill="#0C172B"/>
+    <path d="M240 198 V224 L232 228" fill="none" stroke="#CAA88E" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M222 246 Q240 256 258 246" fill="none" stroke="#B46F6E" stroke-width="3.2" stroke-linecap="round"/>
+    
+      <rect x="190" y="185" width="44" height="26" rx="6" fill="none" stroke="#00E5FF" stroke-opacity="0.7" stroke-width="2"/>
+      <rect x="246" y="185" width="44" height="26" rx="6" fill="none" stroke="#00E5FF" stroke-opacity="0.7" stroke-width="2"/>
+      <line x1="234" y1="196" x2="246" y2="196" stroke="#00E5FF" stroke-opacity="0.7" stroke-width="2"/>
+    
+    <!-- Security Clearance Frame Corner -->
+    <path d="M28 56 V28 H56 M424 28 H452 V56 M28 464 V492 H56 M424 492 H452 V464" fill="none" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="2"/>
+  </svg>

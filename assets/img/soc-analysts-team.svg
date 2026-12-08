@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Cybersecurity Engineering Team in Operations Center">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070D"/>
+      <stop offset="55%" stop-color="#0A1429"/>
+      <stop offset="100%" stop-color="#071022"/>
+    </linearGradient>
+    <linearGradient id="blueCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D6BFF"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="cyanFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="blueFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D6BFF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#1D6BFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#1D6BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#04070D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1D6BFF" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGrad)"/>
+  <rect width="800" height="500" fill="url(#microGrid)"/>
+  <circle cx="400" cy="180" r="240" fill="url(#coreGlow)"/>
+  <!-- Curved Command Wall Displays -->
+  <rect x="75" y="54" width="200" height="132" rx="10" fill="#071226" stroke="#1D6BFF" stroke-width="2"/>
+  <rect x="295" y="42" width="210" height="146" rx="10" fill="#071226" stroke="#00E5FF" stroke-width="2.2" filter="url(#glow)"/>
+  <rect x="525" y="54" width="200" height="132" rx="10" fill="#071226" stroke="#1D6BFF" stroke-width="2"/>
+  <!-- Left screen chart -->
+  <polyline points="94,154 124,136 154,145 184,104 214,116 254,84" fill="none" stroke="#00E5FF" stroke-width="2.5"/>
+  <rect x="94" y="74" width="70" height="6" rx="3" fill="#1D6BFF"/>
+  <rect x="94" y="88" width="110" height="4" rx="2" fill="#3B5C94"/>
+  <!-- Center screen world anomaly mesh -->
+  <ellipse cx="400" cy="115" rx="76" ry="44" fill="none" stroke="#1D6BFF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <ellipse cx="400" cy="115" rx="44" ry="44" fill="none" stroke="#1D6BFF" stroke-opacity="0.45" stroke-width="1.2"/>
+  <line x1="324" y1="115" x2="476" y2="115" stroke="#1D6BFF" stroke-opacity="0.45"/>
+  <circle cx="364" cy="104" r="5" fill="#00E5FF"/>
+  <circle cx="432" cy="126" r="5" fill="#00E5FF"/>
+  <circle cx="412" cy="92" r="4" fill="#1D6BFF"/>
+  <path d="M364 104 Q400 72 432 126" fill="none" stroke="#00E5FF" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <!-- Right screen telemetry bars -->
+  <rect x="546" y="78" width="146" height="8" rx="4" fill="#152B52"/>
+  <rect x="546" y="78" width="112" height="8" rx="4" fill="#00E5FF"/>
+  <rect x="546" y="102" width="146" height="8" rx="4" fill="#152B52"/>
+  <rect x="546" y="102" width="90" height="8" rx="4" fill="#1D6BFF"/>
+  <rect x="546" y="126" width="146" height="8" rx="4" fill="#152B52"/>
+  <rect x="546" y="126" width="130" height="8" rx="4" fill="#00E5FF"/>
+  <rect x="546" y="150" width="146" height="8" rx="4" fill="#152B52"/>
+  <rect x="546" y="150" width="76" height="8" rx="4" fill="#1D6BFF"/>
+  <!-- Command Desk -->
+  <path d="M60 350 Q400 302 740 350 L770 430 L30 430 Z" fill="#0B162E" stroke="#1D6BFF" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Desk Monitors -->
+  <rect x="180" y="256" width="112" height="72" rx="6" fill="#0D1E3D" stroke="#00E5FF" stroke-opacity="0.6"/>
+  <rect x="344" y="246" width="112" height="72" rx="6" fill="#0D1E3D" stroke="#1D6BFF" stroke-opacity="0.8"/>
+  <rect x="508" y="256" width="112" height="72" rx="6" fill="#0D1E3D" stroke="#00E5FF" stroke-opacity="0.6"/>
+  <!-- 3 Stylized Analysts Collaborating -->
+  <!-- Left Analyst -->
+  <g>
+    <circle cx="236" cy="296" r="24" fill="#14284E" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1.6"/>
+    <path d="M188 394 C188 346 284 346 284 394 Z" fill="#0F2042" stroke="#1D6BFF" stroke-width="1.6"/>
+  </g>
+  <!-- Center Lead Analyst -->
+  <g>
+    <circle cx="400" cy="282" r="27" fill="#18315E" stroke="#00E5FF" stroke-width="2"/>
+    <path d="M342 396 C342 340 458 340 458 396 Z" fill="#132954" stroke="#00E5FF" stroke-opacity="0.7" stroke-width="1.8"/>
+  </g>
+  <!-- Right Analyst -->
+  <g>
+    <circle cx="564" cy="296" r="24" fill="#14284E" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1.6"/>
+    <path d="M516 394 C516 346 612 346 612 394 Z" fill="#0F2042" stroke="#1D6BFF" stroke-width="1.6"/>
+  </g>
+  <!-- Desk glow strip -->
+  <path d="M64 354 Q400 308 736 354" fill="none" stroke="#00E5FF" stroke-opacity="0.6" stroke-width="2"/>
+</svg>
